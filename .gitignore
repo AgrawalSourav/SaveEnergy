@@ -1,0 +1,10 @@
+# Data files (like your .csv and .db)
+*.csv
+*.db
+
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
