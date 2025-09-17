@@ -71,15 +71,3 @@ The complete analysis, code, methodology, and all visualizations are contained w
 
 1.  Ensure the `HomeC.csv` data file is in the root directory.
 2.  Open and run the `HomeEnergy.ipynb` notebook in a compatible editor like VS Code or JupyterLab.
-
-***
-
-## Team Members
-
-This project was developed by:
-- Sourav Agrawal
-- Athang Bachhav
-- Anirudh Devella
-- Madhuri Naik
-
-***
